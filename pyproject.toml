@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Alan Aguiar }]
+authors = [{ name = "Alan Aguiar" }]
 keywords = ["fischertechnik", "robo tx", "robotx", "robotics", "education", "ftmsclib", "umfish50"]
 classifiers = [
     "Development Status :: 3 - Alpha",
