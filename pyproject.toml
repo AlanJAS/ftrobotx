@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ftrobotx"
+dynamic = ["version"]
+description = "Control del fischertechnik ROBO TX Controller en Python puro, sin DLL (proyecto no oficial)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Alan Aguiar }]
+keywords = ["fischertechnik", "robo tx", "robotx", "robotics", "education", "ftmsclib", "umfish50"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "Natural Language :: Spanish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: System :: Hardware :: Hardware Drivers",
+]
+dependencies = ["pyserial>=3.4"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+ftrobotx = "ftrobotx.__main__:main"
+ftrobotx-sim = "ftrobotx.simulator:main"
+
+[project.urls]
+Homepage = "https://github.com/AlanJAS/ftrobotx"
+Issues = "https://github.com/AlanJAS/ftrobotx/issues"
+
+[tool.setuptools]
+packages = ["ftrobotx"]
+py-modules = ["FishFaTXPy"]
+
+[tool.setuptools.dynamic]
+version = { attr = "ftrobotx.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
